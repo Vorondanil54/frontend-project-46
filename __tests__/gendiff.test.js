@@ -31,3 +31,23 @@ test('gendiff flat yaml - stylish', () => {
 
 	expect(genDiff(file1Path, file2Path)).toEqual(expected)
 })
+
+test('gendiff recursive json - stylish', () => {
+	const file1Path = getFixturePath('file1Recursive.json')
+	const file2Path = getFixturePath('file2Recursive.json')
+
+	const expectedFile = getFixturePath('expected_recursive_stylish.txt')
+	const expected = readFile(expectedFile)
+
+	expect(genDiff(file1Path, file2Path)).toEqual(expected)
+})
+
+test('gendiff recursive yaml - stylish', () => {
+	const file1Path = getFixturePath('file1Recursive.yaml')
+	const file2Path = getFixturePath('file2Recursive.yaml')
+
+	const expectedFile = getFixturePath('expected_recursive_stylish.txt')
+	const expected = readFile(expectedFile)
+
+	expect(genDiff(file1Path, file2Path)).toEqual(expected)
+})
