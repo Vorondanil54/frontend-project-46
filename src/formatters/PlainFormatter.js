@@ -30,7 +30,7 @@ export default class PlainFormatter {
 					case 'nested':
 						return iter(node.children, [...ancestors, node.key])
 					case 'added':
-						return `Property ${styleText('bold', `'${propertyPath}'`)} was ${styleText(['green', 'bold'], 'added')} with value ${styleText('greenBright', `${formatValue(node.value)}`)}`
+						return `Property ${styleText('bold', `'${propertyPath}'`)} was ${styleText(['green', 'bold'], 'added')} with value: ${styleText('greenBright', `${formatValue(node.value)}`)}`
 					case 'deleted':
 						return `Property ${styleText('bold', `'${propertyPath}'`)} was ${styleText(['red', 'bold'], 'removed')}`
 					case 'changed':
