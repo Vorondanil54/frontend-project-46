@@ -1,7 +1,7 @@
 {
   "name": "@hexlet/code",
   "version": "1.0.0",
-  "description": "CLI utility that output difference of two files",
+  "description": "CLI utility that outputs difference of two files",
   "homepage": "https://github.com/Vorondanil54/frontend-project-46#readme",
   "bugs": {
     "url": "https://github.com/Vorondanil54/frontend-project-46/issues"
@@ -17,6 +17,8 @@
     "gendiff": "bin/gendiff.js"
   },
   "scripts": {
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
     "test": "vitest run",
     "test:watch": "vitest",
     "test:coverage": "vitest run --coverage"
