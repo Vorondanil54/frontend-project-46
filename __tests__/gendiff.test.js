@@ -90,3 +90,41 @@ test('gendiff recursive yaml - plain', () => {
 
 	expect(genDiff(file1Path, file2Path, 'plain')).toEqual(expected)
 })
+
+// JSON format
+test('gendiff flat json - json', () => {
+	const file1Path = getFixturePath('file1.json')
+	const file2Path = getFixturePath('file2.json')
+
+	const result = genDiff(file1Path, file2Path, 'json')
+
+	expect(() => JSON.parse(result)).not.toThrow()
+	expect(JSON.parse(result)).toEqual(expect.any(Array))
+})
+test('gendiff flat yaml - json', () => {
+	const file1Path = getFixturePath('file1.yaml')
+	const file2Path = getFixturePath('file2.yaml')
+
+	const result = genDiff(file1Path, file2Path, 'json')
+
+	expect(() => JSON.parse(result)).not.toThrow()
+	expect(JSON.parse(result)).toEqual(expect.any(Array))
+})
+test('gendiff recursive json - json', () => {
+	const file1Path = getFixturePath('file1Recursive.json')
+	const file2Path = getFixturePath('file2Recursive.json')
+
+	const result = genDiff(file1Path, file2Path, 'json')
+
+	expect(() => JSON.parse(result)).not.toThrow()
+	expect(JSON.parse(result)).toEqual(expect.any(Array))
+})
+test('gendiff recursive yaml - json', () => {
+	const file1Path = getFixturePath('file1Recursive.yaml')
+	const file2Path = getFixturePath('file2Recursive.yaml')
+
+	const result = genDiff(file1Path, file2Path, 'json')
+
+	expect(() => JSON.parse(result)).not.toThrow()
+	expect(JSON.parse(result)).toEqual(expect.any(Array))
+})
