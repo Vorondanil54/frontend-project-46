@@ -1,8 +1,11 @@
 install:
 	npm install
 
+lint:
+	npm run lint
+
 test:
-	npm test
+	npm run test
 
 start:
 	node bin/gendiff.js
