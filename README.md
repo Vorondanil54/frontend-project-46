@@ -24,7 +24,13 @@ cd frontend-project-46
 ## Использование
 
 <!-- Добавьте примеры запуска и запись asciinema — именно это смотрит работодатель -->
+[![asciicast](https://asciinema.org/a/LSQ4NnI5TfflmNdP.svg)](https://asciinema.org/a/LSQ4NnI5TfflmNdP)
 
+[![asciicast](https://asciinema.org/a/SmY04mAOFiFtZE95.svg)](https://asciinema.org/a/SmY04mAOFiFtZE95)
+
+[![asciicast](https://asciinema.org/a/c0oyPgaHyHPQa9G0.svg)](https://asciinema.org/a/c0oyPgaHyHPQa9G0)
+
+[![asciicast](https://asciinema.org/a/mLyXTzTXaJ208lDF.svg)](https://asciinema.org/a/mLyXTzTXaJ208lDF)
 ---
 
 <details>
